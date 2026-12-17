@@ -1,0 +1,8 @@
+customtkinter==5.2.2
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+Pillow==11.0.0
+PyAutoGUI==0.9.54
+sounddevice==0.5.2
+vosk==0.3.45
